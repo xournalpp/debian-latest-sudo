@@ -1,5 +1,5 @@
 #Download base image latest debian
-FROM debian:latest
+FROM debian:trixie
 
 # Update Software repository
 RUN apt-get update
